@@ -1,1 +1,1 @@
-Run polygon_dex_arbitrage.py to use it.
+Run: polygon_dex_arbitrage.py - to use it.
