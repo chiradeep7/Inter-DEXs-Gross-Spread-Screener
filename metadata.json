@@ -1,0 +1,6 @@
+{
+  "name": "Polygon PoS Cross-DEX Arbitrage Scanner",
+  "description": "High-performance static-typed Python arbitrage execution engine and real-time analytics console for Polygon PoS ERC-20/USDT cross-DEX liquidity pools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
